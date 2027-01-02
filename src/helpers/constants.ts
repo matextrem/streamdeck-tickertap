@@ -479,6 +479,7 @@ export const QUOTE_REPLACEMENTS: Record<
       DOGE: { value: 'dogecoin' },
       LINK: { value: 'chainlink' },
       XMR: { value: 'monero' },
+      XNO: { value: 'nano' },
       TRX: { value: 'tron' },
       EOS: { value: 'eos' },
       VET: { value: 'vechain' },
